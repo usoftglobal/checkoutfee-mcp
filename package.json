@@ -1,0 +1,57 @@
+{
+  "name": "checkoutfee-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for payment gateway fee calculation, reverse invoice pricing, and monthly checkout TCO comparison (Stripe, PayPal, Square, Shopify Payments, Adyen). Backed by CheckoutFee.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "checkoutfee-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/checkoutfee-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "checkoutfee",
+    "payment-fees",
+    "stripe-fees",
+    "paypal-fees",
+    "square-fees",
+    "shopify-payments",
+    "adyen",
+    "reverse-fee-calculator",
+    "ecommerce",
+    "cli"
+  ],
+  "homepage": "https://checkoutfee.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/checkoutfee-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/checkoutfee-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}

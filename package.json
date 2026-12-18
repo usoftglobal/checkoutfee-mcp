@@ -9,7 +9,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "checkoutfee-mcp": "./bin/cli.js"
+    "checkoutfee-mcp": "bin/cli.js"
   },
   "files": [
     "bin",

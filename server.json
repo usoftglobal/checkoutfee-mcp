@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.usoftglobal/checkoutfee-mcp",
   "title": "CheckoutFee Payment Gateway Fee Calculator MCP",
-  "description": "Calculate exact payment gateway fees, reverse invoice pricing (target net -> gross charge), and monthly checkout TCO across Stripe, PayPal, Square, Shopify Payments, and Adyen.",
+  "description": "Calculate payment gateway fees, reverse invoice pricing, and TCO across Stripe, PayPal, Shopify.",
   "version": "1.0.0",
   "websiteUrl": "https://checkoutfee.com",
   "repository": {
